@@ -128,7 +128,7 @@ const TRASY = [
   },
   {
     id: "mala-petla",
-    nazwa: "Mała pętla dla maluchów",
+    nazwa: "Pętla dla maluchów",
     opis: "Krótka trasa na 20 minut – idealna dla najmłodszych odkrywców.",
     dlugosc: "700 m",
     czas: "ok. 20 min",
